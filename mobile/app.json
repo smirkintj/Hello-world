@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Daily Duel",
+    "slug": "daily-duel",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#121213",
+    "splash": {
+      "backgroundColor": "#121213"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.yourname.dailyduel"
+    },
+    "android": {
+      "package": "com.yourname.dailyduel",
+      "adaptiveIcon": {
+        "backgroundColor": "#121213"
+      }
+    },
+    "plugins": [
+      "expo-haptics"
+    ]
+  }
+}
